@@ -1,0 +1,1 @@
+{"name":"ferreteria-gateway","private":true,"type":"module","scripts":{"dev":"node --watch src/index.js","start":"node src/index.js"},"dependencies":{"connect-pg-simple":"10.0.0","cors":"2.8.5","dotenv":"16.5.0","express":"5.1.0","express-session":"1.19.0","http-proxy-middleware":"3.0.7","jsonwebtoken":"9.0.2","passport":"0.7.0","passport-google-oauth20":"2.0.0","pg":"8.16.3"}}
